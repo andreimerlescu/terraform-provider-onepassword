@@ -1,0 +1,6 @@
+summaries/
+.idea/
+.vscode/
+.env.*
+!.env.example
+bin/
