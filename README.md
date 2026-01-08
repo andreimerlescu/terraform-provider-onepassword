@@ -16,7 +16,7 @@ In your Terraform file (.tf or .hcl):
 terraform {
   required_providers {
     onepassword = {
-      source = "andreimerlescu/terraform-onepassword-provider"
+      source = "andreimerlescu/terraform-provider-onepassword"
       version = "1.0.0"
     }
   }

@@ -1,7 +1,7 @@
 package main
 
 import (
-	"github.com/andreimerlescu/terraform-onepassword-provider/onepassword"
+	"github.com/andreimerlescu/terraform-provider-onepassword/onepassword"
 
 	"github.com/hashicorp/terraform-plugin-sdk/v2/plugin"
 )
